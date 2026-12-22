@@ -35,7 +35,7 @@ My focus is turning complex AI and automation workflows into clear, fast, and re
 
 I’m building [Tigy AI](https://tigyai.com/) so teams can create voice agents that sound human and work with the tools they already use.
 
-You can [talk to your first agent in the browser](https://tigyai.com/docs/getting-started/first-agent) before connecting a phone number.
+[Try the live demo](https://tigyai.com/en-US/demo) and talk to a voice agent trained on your website. No signup required.
 
 ---
 
