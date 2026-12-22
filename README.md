@@ -31,6 +31,14 @@ My focus is turning complex AI and automation workflows into clear, fast, and re
 
 ---
 
+### Tigy AI
+
+I’m building [Tigy AI](https://tigyai.com/) so teams can create voice agents that sound human and work with the tools they already use.
+
+You can [talk to your first agent in the browser](https://tigyai.com/docs/getting-started/first-agent) before connecting a phone number.
+
+---
+
 ## About me
 
 ```ts
